@@ -114,3 +114,53 @@ body {
     padding: 2px 6px;
     border-radius: 4px;
 }
+
+.proyecto {
+    display: grid;
+    align-items: start;
+    margin-top: 0.2em;
+    margin-bottom: 0.2em;
+    padding: 20px 0;
+}
+
+.proyecto-contenido {
+    grid-column: 1;
+}
+
+.detalles {
+    margin-top: 0.5em;
+    padding-left: 18px;
+    color: var(--color);
+    margin-bottom: 0.6em;
+    font-size: 0.9em;
+}
+
+.miniaturas {
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    gap: 10px;
+}
+
+.links {
+    margin-top: 0.0em;
+    margin-bottom: 0.0em;
+    font-size: 0.8em;
+}
+
+.links a {
+    color: var(--blue);
+    text-decoration: none;
+    font-style: italic;
+}
+
+a:-webkit-any-link {
+    cursor: pointer;
+}
+
+.tech {
+    margin-top: 0.6em;
+    color: var(--ash);
+    font-size: 0.8em;
+}
