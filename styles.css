@@ -27,6 +27,21 @@ h1 {
     font-size: 3.0rem;
 }
 
+h4 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.8rem;
+    margin-top: 0.6rem;
+    margin-bottom: 0.2rem;
+}
+
+.proyectos {
+    padding-bottom: 5px;
+    border-bottom: 1px solid;
+}
+
 .subtitle {
     color: var(--ash);
     margin-bottom: 0.5rem;
@@ -63,7 +78,7 @@ body {
 
 .header-right {
     display: flex;
-    justify-content: space-between;
+    justify-content: end;
 }
 
 .container {
@@ -81,4 +96,21 @@ body {
     padding: 15px 32px;
     cursor: pointer;
     font-size: 16px;
+}
+
+.language-toggle {
+    border: none;
+    background: rgb(59, 59, 59);
+    color: rgb(253, 250, 250);
+    padding: 15px 32px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.estado-terminado {
+    color: var(--green);
+    font-size: 0.75em;
+    border: 1px solid #333;
+    padding: 2px 6px;
+    border-radius: 4px;
 }

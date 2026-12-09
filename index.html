@@ -1,10 +1,11 @@
-<!-- Declaracion de tipo de documento --> 
- <!DOCTYPE html>
- <!-- Etiqueta para indicar el lang - en este caso español -->
- <html lang="es">
+<!-- Declaracion de tipo de documento -->
+<!DOCTYPE html>
+<!-- Etiqueta para indicar el lang - en este caso español -->
+<html lang="es">
 
- <!-- Informacion que no se ve en la pagina -->
- <head>
+<!-- Informacion que no se ve en la pagina -->
+
+<head>
     <!-- Etiqueta con el charset UTF-8 para que se vean bien los tildes y las ñ -->
     <meta charset="UTF-8">
     <!-- Meta de viewport para que se vea bien en celulares -->
@@ -17,36 +18,68 @@
     <!-- Link que conecta a la fuente -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&amp;family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&amp;family=Lora:ital,wght@0,400..700;1,400..700&amp;display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&amp;family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&amp;family=Lora:ital,wght@0,400..700;1,400..700&amp;display=swap"
+        rel="stylesheet">
 
     <script>
-        
+        if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.classList.add("dark-theme");
+        }
     </script>
 
 </head>
 
- <!-- Informacion que se ve en la pagina -->
- <body>
+<!-- Informacion que se ve en la pagina -->
+
+<body>
 
     <!-- Etiquetas semanticas -->
-     <header class="header-right">
-        <div></div>
-        <button id="theme-toggle" class="theme-toggle">light</button>
-     </header>
+    <header class="header-right">
+        <button id="theme-toggle" class="theme-toggle">dark</button>
+        <button id="language-toggle" class="language-toggle">es</button>
+    </header>
 
-     <main class="container">
+    <main class="container">
         <header>
             <h1>Amir</h1>
-            <p class="subtitle">Programador Full Stack</p>
+            <p class="subtitle">Desarrollador Sistemas / Web</p>
         </header>
 
         <section>
             <p>Construyo sistemas con alcance completo en el ciclo de vida del desarrollo.</p>
-            <p>Mi objetivo es participar en proyectos o equipos para llevar nuestro talento al máximo y obtener resultados.</p>
+            <p>Mi objetivo es participar en proyectos o equipos para llevar nuestro talento al máximo y obtener
+                resultados.</p>
         </section>
-     </main>
 
+        <section>
+            <h4>Escritos</h4>
+        </section>
 
+        <section>
+            <h4 class="proyectos">Proyectos</h4>
+
+            <div class="proyecto-principal">
+                <h3>RappiGames Tótem <span class="estado-terminado">Terminado</span> </h3>
+
+                <p>El totem de autoservicio favorito de los jugadores de consolas.</p>
+
+                <ul>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+            </div>
+        </section>
+    </main>
     
- </body>
- </html>
+    <script src="script.js"></script>
+
+
+
+</body>
+
+</html>
