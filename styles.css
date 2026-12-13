@@ -4,6 +4,7 @@
     --color: #1f1300;
     --other-bg: #040309;
     --other-color: #FFE9E9;
+    --table-color: #040309;
     --blue: #2b4162;
     --orange: #db504a;
     --red: #7b1b0d;
@@ -39,7 +40,11 @@ h3 {
 
 .proyectos, .educacion {
     padding-bottom: 5px;
-    border-bottom: 1px solid;
+    border-bottom: 1px solid #333;
+}
+
+.utn, .paelv, .tecnico-pc {
+    border-bottom: 1px solid #222;
 }
 
 
@@ -54,6 +59,7 @@ h3 {
     --color: #FFE9E9;
     --other-bg: #ffe7cf;
     --other-color: #1f1300;
+    --table-color: #64E369;
     --blue: #9FAAFF;
     --orange: #FF3939;
     --red: #FF173A;
@@ -77,6 +83,10 @@ body {
     font-size: 1.3rem;
 }
 
+.textoTabla {
+    color: var(--table-color);
+}
+
 .header-right {
     display: flex;
     justify-content: end;
@@ -92,8 +102,8 @@ body {
 
 .theme-toggle {
     border: none;
-    background: black;
-    color: white;
+    background: var(--color);
+    color: var(--other-color);
     padding: 15px 32px;
     cursor: pointer;
     font-size: 16px;
@@ -124,7 +134,7 @@ body {
     border-radius: 4px;
 }
 
-.proyecto {
+.proyecto, .tecnico-pc, .paelv {
     display: grid;
     align-items: start;
     margin-top: 0.2em;
@@ -139,11 +149,12 @@ body {
     margin-top: 0.2em;
     margin-bottom: 0.2em;
     padding: 20px 0;
+    gap: 150px;
     
 }
 
 
-.proyecto-contenido, .utn-contenido {
+.proyecto-contenido, .utn-contenido, .tecnico-pc-contenido {
     grid-column: 1;
 }
 
@@ -155,18 +166,26 @@ body {
     font-size: 0.9em;
 }
 
-.miniaturas {
+.miniaturas, .tecnico-pc-certificado {
     grid-column: 2;
     display: flex;
     flex-direction: column;
     margin: 10px;
     gap: 10px;
 }
+
+.tecnico-pc-certificado {
+
+    border: 5px solid #686565;
+}
 .utn-resultados {
-    /* grid-column: 2; */
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
     min-width: 0;
     overflow-x: auto;
-    max-height: 400px;
+    max-height: 150px;
+    max-width: 500px;
 
 }
 
